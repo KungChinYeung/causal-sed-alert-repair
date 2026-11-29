@@ -1,0 +1,6 @@
+arch,model,mode,scope,n_diff_cls,max_abs_diff,cal_sym_diff_alerts,cal_f64_alerts,cal_sym_diff_pct
+CausalGRU,s20261014_D4,dyn,gru_body,2,3,18,1107,1.626
+CausalGRU,s20261014_D4,dyn,proj_head,2,1,19,1106,1.718
+CausalGRU,s20261015_D4,dyn,gru_body,2,1,20,1090,1.835
+CausalGRU,s20261016_C0,dyn,full,2,2,25,1139,2.195
+CausalGRU,s20261016_D4,s64_pct,gru_body,2,5,92,1106,8.318
