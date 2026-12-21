@@ -1,0 +1,20 @@
+# Runtime Environment (Applied Acoustics v2.0 Release)
+# Python 3.11.15 (x86-64 Linux, ONNX Runtime CPUExecutionProvider)
+contourpy==1.3.3
+cycler==0.12.1
+flatbuffers==25.12.19
+fonttools==4.68.0
+kiwisolver==1.5.1
+matplotlib==3.11.2
+ml_dtypes==0.6.0
+numpy==2.4.6
+onnx==1.23.2
+onnxruntime==1.31.0
+packaging==26.3
+pillow==13.0.0
+protobuf==7.36.2
+psutil==7.2.2
+pyparsing==3.3.3
+python-dateutil==4.0.0
+typing_extensions==4.16.0
+tzdata==2026.6
